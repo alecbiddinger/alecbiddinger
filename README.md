@@ -15,7 +15,6 @@ I am building deeper security operations, detection engineering, and automation 
 - Developing Python tools for log analysis and security automation
 - Building reusable troubleshooting environments with Docker, Bash, and PowerShell
 - Strengthening practical Linux, networking, and SQL skills
-- Preparing for the CompTIA Security+ exam
 
 ## Featured Projects
 
@@ -103,6 +102,7 @@ Planned improvements include structured output, timestamp extraction, IPv6 suppo
 
 ### Certifications & Training
 
+- CompTIA Security+ Certification, Oct 2026
 - Google Cybersecurity Professional Certification, Aug 2026
 - TryHackMe SEC0, May 2026
 - Boot.dev
